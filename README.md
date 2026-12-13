@@ -11,3 +11,11 @@ Building distributed key-value database engines (in-memory, disk-backed, and ser
 ### Open Source
 
 Lead maintainer of **[RedisShake](https://github.com/tair-opensource/RedisShake)** (4.5k+ stars), the most widely used open-source data migration and replication tool for Redis and Valkey. Also maintain [resp-benchmark](https://github.com/tair-opensource/resp-benchmark) and [data-migration-for-dynamodb](https://github.com/tair-opensource/data-migration-for-dynamodb).
+
+### Side Projects
+
+Small tools I built for my own daily use:
+
+- **[Lukou](https://github.com/suxb201/lukou)**: a personal macOS proxy app.
+- **[OnlyCalendar](https://github.com/suxb201/OnlyCalendar)** ([App Store](https://apps.apple.com/cn/app/id6448953877)): a minimalist iOS calendar app for quick daily viewing.
+- **[keychron-he-cli](https://github.com/suxb201/keychron-he-cli)**: a CLI tool for my Keychron K2 HE keyboard, for firmware updates and troubleshooting.
