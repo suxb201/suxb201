@@ -14,8 +14,9 @@ Lead maintainer of **[RedisShake](https://github.com/tair-opensource/RedisShake)
 
 ### Side Projects
 
-Small tools I built for my own daily use:
+Small tools and experiments built on the side:
 
+- **[SnakeGo](https://github.com/suxb201/SnakeGo)**: a 1st-place RL agent for the SnakeGo AI competition, built with self-play PPO, MCTS, and a C++ AVX-512 INT8 inference engine.
 - **[Lukou](https://github.com/suxb201/lukou)**: a personal macOS proxy app.
 - **[OnlyCalendar](https://github.com/suxb201/OnlyCalendar)** ([App Store](https://apps.apple.com/cn/app/id6448953877)): a minimalist iOS calendar app for quick daily viewing.
 - **[keychron-he-cli](https://github.com/suxb201/keychron-he-cli)**: a CLI tool for my Keychron K2 HE keyboard, for firmware updates and troubleshooting.
